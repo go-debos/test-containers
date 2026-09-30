@@ -52,10 +52,10 @@ jobs:
             dockerfile: debian
             distro: ubuntu
             base-image: ubuntu:stonking
-          - image-name: fedora-latest
+          - image-name: fedora-45
             distro: fedora
             dockerfile: fedora
-            base-image: fedora:latest
+            base-image: fedora:45
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
